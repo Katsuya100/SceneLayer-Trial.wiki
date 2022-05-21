@@ -29,12 +29,14 @@ SceneLayer体験版は下記の要項に従い使用してください。
 - 無償での利用
 - 商用利用
 - SceneLayer体験版を使って作ったソースコードの公開
-- SceneLayer体験版を使って作った成果物の公開
+  - PackageManagerからgithubパッケージでインストールしてください。
+- SceneLayer体験版を使って作ったソフトウェアの公開
+- 特定のプロジェクトメンバー内でのSceneLayer体験版パッケージの共有
 
 ### やってはいけないこと
 
-- 二次配布
-- ソースコードの改造/変更
+- 「やっていいこと」に含まれないすべての二次配布
+- SceneLayer体験版に含まれるソースコードの改造/変更
 - 左上に表示される表記[Thanks for using "SceneLayer Trial Version"!]を消す/隠す行為
 
 **SceneLayer製品版** はAssetStore上のライセンス規約に準拠します。
