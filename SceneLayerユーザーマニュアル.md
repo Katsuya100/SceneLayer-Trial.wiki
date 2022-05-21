@@ -26,16 +26,21 @@ overrideすることで高いカスタム性を発揮します。
 
 ### やっていいこと
 
-- 無償での利用
-- 商用利用
-- SceneLayer体験版を使って作ったソースコードの公開
-- SceneLayer体験版を使って作ったソフトウェアの公開
-- 特定のプロジェクトメンバー内でのSceneLayer体験版パッケージの共有
+- 無償でのSceneLayer体験版の利用。
+- 商用でのSceneLayer体験版の利用。
+- SceneLayer体験版を使って作ったソースコードの公開。
+- SceneLayer体験版を使って作ったソフトウェアの公開。
+- プロジェクトメンバー内でのSceneLayer体験版パッケージの共有。
 
 ### やってはいけないこと
 
 - 「やっていいこと」に含まれないすべての二次配布
-- SceneLayer体験版に含まれるソースコードの改造/変更
-- 左上に表示される表記[Thanks for using "SceneLayer Trial Version"!]を消す/隠す行為
+- SceneLayer体験版に含まれるソースコードの改造/変更。
+- 左上に表示される表記 **[Thanks for using "SceneLayer Trial Version"!]** を消す/隠す行為。
+- 他の人がSceneLayer体験版を使って作ったソフトウェアやソースコードを権利者の許可なしに公開すること。
+- 意図を問わず、自身の成果物を、開発者Katuusagi(Katsuya100)によるオフィシャルなものであるかのように誤認させること。
+- 意図を問わず、差別的、宗教的、政治的用途での利用。
+- 意図を問わず、人を不快にさせる用途での利用。
+- 意図を問わず、Katuusagi(Katsuya100)を貶めるような利用。
 
 **SceneLayer製品版** はAssetStore上のライセンス規約に準拠します。
