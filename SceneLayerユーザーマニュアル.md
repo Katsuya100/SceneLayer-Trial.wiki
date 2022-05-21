@@ -37,4 +37,4 @@ SceneLayer体験版は下記の要項に従い使用してください。
 - ソースコードの改造/変更
 - 左上に表示される表記[Thanks for using "SceneLayer Trial Version"!]を消す/隠す行為
 
-SceneLayer製品版はAssetStore上のライセンス規約に準拠します。
+**SceneLayer製品版** はAssetStore上のライセンス規約に準拠します。
