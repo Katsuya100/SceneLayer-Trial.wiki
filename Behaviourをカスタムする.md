@@ -29,8 +29,9 @@ Layerは一画面の単位を表すデータですので、
 ![image](https://user-images.githubusercontent.com/33303650/195982007-d4ea11a9-4f63-42af-abec-444e44917244.png)
 1. Projectビュー上で[右クリック > Create > SceneLayer > Layer Behaviour]を選択。  
 2. LayerBehaviourの名前を入力（ `Title` 等）  
-3. SceneLayerEditorの右クリックメニューからLayerを作成し、Inspectorから `BehaviourType` を選択  
-4. 先程作ったScriptを設定する。  
+3. SceneLayerEditor上を右クリック
+4. Layerを作成し、Inspectorから `BehaviourType` を選択  
+5. 先程作ったScriptを設定する。  
 ![image](https://user-images.githubusercontent.com/33303650/195983004-d09a16ba-4c6d-4a07-ac7d-70ca5ec71838.png)
 
 ## イベント関数
