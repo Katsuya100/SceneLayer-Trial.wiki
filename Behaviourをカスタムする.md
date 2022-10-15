@@ -33,6 +33,7 @@ Layerは一画面の単位を表すデータですので、
 4. Layerを作成し、Inspectorから `BehaviourType` を選択  
 5. 先程作ったScriptを設定する。  
 
+## イベント関数
 ### OnInitialize  
 初期化処理。  
 一回だけ呼び出される。  
