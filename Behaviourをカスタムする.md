@@ -55,15 +55,29 @@ OnEntry～OnExitの間、毎フレーム呼ばれる。
 そのため、手動でロードしたいものがある場合や、  
 遷移中演出を用意したい場合はここに記載できる。  
   
-Fromと書かれているものは遷移先で呼び出される。  
-Toと書かれているものは遷移元で呼び出される。  
+各イベント関数ごとの呼び出しタイミング、Layerの規則は下記の通り
   
-Preと書かれているものは、遷移開始前(OnExit以前)に呼び出される。  
-Postと書かれているものは、遷移完了後(OnEntry以降)に呼び出される。  
-PreでもPostでもないものは、遷移中（OnExitとOnEntryの間）に呼び出される。  
-  
-Parentと書かれているものは、親レイヤーの遷移時に呼び出される。  
-Childと書かれているものは、子レイヤーの遷移時に呼び出される。  
+|  イベント関数  |  タイミング  |  呼び出しLayer  |
+| ---- | ---- | ---- |
+|  OnPreTransitFrom  |  遷移開始前  |  遷移先  |
+|  OnPreTransitTo  |  遷移開始前  |  遷移元  |
+|  OnTransitFrom  |  遷移中  |  遷移先  |
+|  OnTransitTo  |  遷移中  |  遷移元  |
+|  OnPostTransitFrom  |  遷移終了後  |  遷移先  |
+|  OnPostTransitTo  |  遷移終了後  |  遷移元  |
+|  OnPreParentTransitFrom  |  親Layerの遷移開始前  |  遷移先の子Layer  |
+|  OnPreParentTransitTo  |  親Layerの遷移開始前  |  遷移元の子Layer  |
+|  OnParentTransitFrom  |  親Layerの遷移中  |  遷移先の子Layer  |
+|  OnParentTransitTo  |  親Layerの遷移中  |  遷移元の子Layer  |
+|  OnPostParentTransitFrom  |  親Layerの遷移終了後  |  遷移先の子Layer  |
+|  OnPostParentTransitTo  |  親Layerの遷移終了後  |  遷移元の子Layer  |
+|  OnPreChildTransit  |  子Layerの遷移開始前  |  遷移先と遷移元の親Layer  |
+|  OnChildTransit  |  子Layerの遷移中  |  遷移先と遷移元の親Layer  |
+|  OnPostChildTransit  |  子Layerの遷移終了後  |  遷移先と遷移元の親Layer  |
+
+遷移中 … OnExitからOnEntryの間  
+遷移開始前 … OnExit以前  
+遷移終了後 … OnEntry以降  
   
 ### OnCheckError  
 エラーチェック処理。  
