@@ -29,9 +29,8 @@ Layerは一画面の単位を表すデータですので、
 ![image](https://user-images.githubusercontent.com/33303650/195982007-d4ea11a9-4f63-42af-abec-444e44917244.png)
 1. Projectビュー上で[右クリック > Create > SceneLayer > Layer Behaviour]を選択。  
 2. LayerBehaviourの名前を入力（ `Title` 等）  
-3. Scriptを開き、好きな処理を記載する。  
-4. Layerを作成し、Inspectorから `BehaviourType` を選択  
-5. 先程作ったScriptを設定する。  
+3. SceneLayerEditorの右クリックメニューからLayerを作成し、Inspectorから `BehaviourType` を選択  
+4. 先程作ったScriptを設定する。  
 ![image](https://user-images.githubusercontent.com/33303650/195983004-d09a16ba-4c6d-4a07-ac7d-70ca5ec71838.png)
 
 ## イベント関数
@@ -110,9 +109,8 @@ Transitionをカスタムすると、遷移条件をプログラマブルに記�
 ![image](https://user-images.githubusercontent.com/33303650/195982058-2d33aff0-18c6-4321-bc33-7c2ca5e25e2b.png)
 1. Projectビュー上で[右クリック > Create > SceneLayer > Transition Behaviour]を選択。  
 2. Transitionの名前を入力  
-3. Scriptを開き、好きな処理を記載する。  
-4. Transitionを作成し、Inspectorから `BehaviourType` を選択  
-5. 先程作ったScriptを設定する。  
+3. SceneLayerEditor上、Layerの右クリックメニューからTransitionを作成し、Inspectorから `BehaviourType` を選択  
+4. 先程作ったScriptを設定する。  
 ![image](https://user-images.githubusercontent.com/33303650/195982858-b18ce940-de2e-4ea6-b10a-4e3465eff194.png)
 
 ## イベント関数  
