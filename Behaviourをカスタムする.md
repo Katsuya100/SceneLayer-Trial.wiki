@@ -32,6 +32,8 @@ Layerは一画面の単位を表すデータですので、
 3. Scriptを開き、好きな処理を記載する。  
 4. Layerを作成し、Inspectorから `BehaviourType` を選択  
 5. 先程作ったScriptを設定する。  
+![image](https://user-images.githubusercontent.com/33303650/195982832-a3bde090-4db4-4852-990e-8dc1f816bfc6.png)
+
 
 ## イベント関数
 ### OnInitialize  
@@ -112,6 +114,7 @@ Transitionをカスタムすると、遷移条件をプログラマブルに記�
 3. Scriptを開き、好きな処理を記載する。  
 4. Transitionを作成し、Inspectorから `BehaviourType` を選択  
 5. 先程作ったScriptを設定する。  
+![image](https://user-images.githubusercontent.com/33303650/195982858-b18ce940-de2e-4ea6-b10a-4e3465eff194.png)
 
 ## イベント関数  
 ### IsTransitable(必須)  
@@ -171,7 +174,8 @@ Loaderは登録されたLayerにおける画面要素をロード、生成、破
 4. LayerのInspectorを開く  
 5. Loaderを作成し、`BehaviourType`を選択  
 5. 先程作ったScriptを設定する。  
- 
+![image](https://user-images.githubusercontent.com/33303650/195982891-ceb9cac3-e360-41fe-a5ab-1244afb8c93f.png)
+  
 ## イベント関数  
 ### GetInstance(必須)  
 生成したインスタンスを返却する。  
