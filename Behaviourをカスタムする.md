@@ -175,7 +175,7 @@ Loaderは登録されたLayerにおける画面要素をロード、生成、破
 ### GetInstanceType(必須)  
 生成するインスタンスの型を返却する。  
 不明な場合はobjectで良いが、なるべく絞り込まれていることが望ましい。  
-絞り込まれている場合、Tipsの「LoaderのインスタンスイベントをLayerで受け取る」で活用しやすくなる。  
+絞り込まれている場合、「[LoaderのインスタンスイベントをLayerで受け取る](https://github.com/Katsuya100/SceneLayer-Trial/wiki/Tips)」で活用しやすくなる。  
   
 ### Load(必須)  
 ロード処理。  
