@@ -19,7 +19,7 @@ Layer内の構成要素を表すデータ
 # Layerのカスタム
 Layerをカスタムするには `LayerBehaviour` を継承します。  
 Layerは一画面の単位を表すデータですので、  
-従来、シーンのルートに配置されがちだった不格好な神コンポーネントが不要になります。  
+従来、シーンのルートに配置されがちだった不格好なコンポーネントが不要になります。  
 また、画面遷移の際に、データを転送する場合、  
 従来は「Unload前にDontDestroyOnloadにデータを逃がす」といった一手間が必要でしたが、  
 すべてのLayerは常時オンメモリなので「Layerに保持したデータをそのまま次のLayerに引き継ぐ」  
@@ -32,7 +32,6 @@ Layerは一画面の単位を表すデータですので、
 4. Layerを作成し、Inspectorから `BehaviourType` を選択  
 5. 先程作ったScriptを設定する。  
 
-## イベント関数  
 ### OnInitialize  
 初期化処理。  
 一回だけ呼び出される。  
@@ -100,6 +99,10 @@ Behaviour変更時処理。
 変更後のLayerBehavoiurに引き継ぎたい値があればここでコピーできる。  
 
 # Transitionのカスタム
+Transitionをカスタムするには `TransitionBehaviour` を継承します。  
+Transitionをカスタムすると、遷移条件をプログラマブルに記載することが可能になります。  
+また、遷移時のイベントを記載できるので「遷移中にキャッシュクリアを行う」などの、共通処理をまとめて書くことも可能です。  
+
 ## Scriptの作成
 1. Projectビュー上で[右クリック > Create > SceneLayer > Transition Behaviour]を選択。  
 2. Transitionの名前を入力  
@@ -152,6 +155,10 @@ Behaviour変更時処理。
 変更後のTransitionBehaviourに引き継ぎたい値があればコピーできる。 
 
 # Loaderのカスタム
+Loaderをカスタムするには `LoaderBehaviour` を継承します。  
+Loaderは登録されたLayerにおける画面要素をロード、生成、破棄、解放する役割を持っています。  
+
+
 ## Scriptの作成
 1. Projectビュー上で[右クリック > Create > SceneLayer > Loader Behaviour]を選択。  
 2. Loaderの名前を入力（ `AssetLoader` 等）  
@@ -210,5 +217,5 @@ result.Add(new ErrorObject("Error Message.", nameof(_reasonMember)));
   
 ### OnChangeBehaviourTo（エディタ用）  
 Behaviour変更時処理。  
-変更後のBehaviourに引き継ぎたい値があればコピーできる。  
+変更後のLoaderBehaviourに引き継ぎたい値があればコピーできる。  
   
