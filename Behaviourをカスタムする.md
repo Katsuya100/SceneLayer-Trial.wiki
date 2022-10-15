@@ -83,7 +83,52 @@ result.Add(new ErrorObject("Error Message.", nameof(_reasonMember)));
   
 ### OnChangeBehaviourTo（エディタ用）  
 Behaviour変更時処理。  
-変更後のBehaviourに引き継ぎたい値があればコピーできる。  
+変更後のLayerBehavoiurに引き継ぎたい値があればここでコピーできる。  
 
 # Transitionのカスタム
+## Scriptの作成
+1. Projectビュー上で[右クリック > Create > SceneLayer > Transition Behaviour]を選択。  
+2. Transitionの名前を入力  
+3. Scriptを開き、好きな処理を記載する。  
+4. Transitionを作成し、Inspectorから `BehaviourType` を選択  
+5. 先程作ったScriptを設定する。  
+
+## イベント関数  
+### IsTransitable(必須)  
+Transitionが有効な場合、この関数は毎フレームチェックされる。  
+遷移可能になったときにtrueをreturnすると、遷移が実行される。  
+  
+### OnInitialize  
+初期化処理。  
+一回だけ呼び出される。  
+  
+### OnTransit系  
+遷移処理を記載するコールバック郡。  
+コルーチンになっており、このコールバックが完了するまで遷移は完了しない。  
+そのため、遷移が完了するまでに行っておきたい処理があればここに記載する。  
+  
+OnPreTransitは、遷移開始前(LayerBehaviour.OnExit以前)に呼び出される。  
+OnPostTransitは、遷移完了後(LayerBehaviour.OnEntry以降)に呼び出される。  
+OnTransitは、遷移中（LayerBehaviour.OnExitとLayerBehaviour.OnEntryの間）に呼び出される。  
+  
+### OnCheckError  
+エラーチェック処理。  
+入力されたパラメーターにエラーがある場合、  
+渡された引数にエラー情報を追加すると、  
+エディタ上で確認できる他、起動時に実行時エラーとして検出できる。  
+```.cs
+// 第一引数：エラーメッセージ（必須）
+// 可変長引数：原因となったSerializeFieldがある場合、そのField名
+result.Add(new ErrorObject("Error Message.", nameof(_reasonMember)));
+```  
+  
+### OnDuplicatedAsset（エディタ用）  
+アセット複製時処理。  
+複製元が引数で渡されるため  
+複製時に引き継ぎたい値があればコピーできる。  
+  
+### OnChangeBehaviourTo（エディタ用）  
+Behaviour変更時処理。  
+変更後のBehaviourに引き継ぎたい値があればコピーできる。 
+
 # Loaderのカスタム
