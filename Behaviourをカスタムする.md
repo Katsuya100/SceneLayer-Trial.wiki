@@ -26,6 +26,7 @@ Layerは一画面の単位を表すデータですので、
 といったことが可能になります。  
   
 ## Scriptの作成
+![image](https://user-images.githubusercontent.com/33303650/195982007-d4ea11a9-4f63-42af-abec-444e44917244.png)
 1. Projectビュー上で[右クリック > Create > SceneLayer > Layer Behaviour]を選択。  
 2. LayerBehaviourの名前を入力（ `Title` 等）  
 3. Scriptを開き、好きな処理を記載する。  
@@ -104,6 +105,7 @@ Transitionをカスタムすると、遷移条件をプログラマブルに記�
 また、遷移時のイベントを記載できるので「遷移中にキャッシュクリアを行う」などの、共通処理をまとめて書くことも可能です。  
 
 ## Scriptの作成
+![image](https://user-images.githubusercontent.com/33303650/195982058-2d33aff0-18c6-4321-bc33-7c2ca5e25e2b.png)
 1. Projectビュー上で[右クリック > Create > SceneLayer > Transition Behaviour]を選択。  
 2. Transitionの名前を入力  
 3. Scriptを開き、好きな処理を記載する。  
@@ -161,6 +163,7 @@ Loaderは登録されたLayerにおける画面要素をロード、生成、破
 カスタムすることによって、プロジェクト固有のアセットマネージャーを経由する事になると考えられます。  
 
 ## Scriptの作成
+![image](https://user-images.githubusercontent.com/33303650/195982069-7b55d57c-8f2b-44d6-8a2b-beed9402d4c1.png)
 1. Projectビュー上で[右クリック > Create > SceneLayer > Loader Behaviour]を選択。  
 2. Loaderの名前を入力（ `AssetLoader` 等）  
 3. Scriptを開き、好きな処理を記載する。  
