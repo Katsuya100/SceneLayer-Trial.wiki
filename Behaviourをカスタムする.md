@@ -157,7 +157,8 @@ Behaviour変更時処理。
 # Loaderのカスタム
 Loaderをカスタムするには `LoaderBehaviour` を継承します。  
 Loaderは登録されたLayerにおける画面要素をロード、生成、破棄、解放する役割を持っています。  
-
+しかし、実際のアセット管理はプロジェクトによって様々なため、  
+カスタムすることによって、プロジェクト固有のアセットマネージャーを経由する事になると考えられます。  
 
 ## Scriptの作成
 1. Projectビュー上で[右クリック > Create > SceneLayer > Loader Behaviour]を選択。  
