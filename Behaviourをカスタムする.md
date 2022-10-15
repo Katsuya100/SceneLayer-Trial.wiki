@@ -152,3 +152,63 @@ Behaviour変更時処理。
 変更後のTransitionBehaviourに引き継ぎたい値があればコピーできる。 
 
 # Loaderのカスタム
+## Scriptの作成
+1. Projectビュー上で[右クリック > Create > SceneLayer > Loader Behaviour]を選択。  
+2. Loaderの名前を入力（ `AssetLoader` 等）  
+3. Scriptを開き、好きな処理を記載する。  
+4. LayerのInspectorを開く  
+5. Loaderを作成し、`BehaviourType`を選択  
+5. 先程作ったScriptを設定する。  
+ 
+## イベント関数  
+### GetInstance(必須)  
+生成したインスタンスを返却する。  
+  
+### GetInstanceType(必須)  
+生成するインスタンスの型を返却する。  
+不明な場合はobjectで良いが、なるべく絞り込まれていることが望ましい。  
+絞り込まれている場合、Tipsの「LoaderのインスタンスイベントをLayerで受け取る」で活用しやすくなる。  
+  
+### Load(必須)  
+ロード処理。  
+自前のロード処理やアセットマネージャーを使いたい場合はここに書く。  
+(LayerBehaviour.OnTransit系にロード処理を書いてもいいが、  
+ここに書けばプリロードに対応できるためオススメ）  
+また、対象の定まっていないアセットを複数まとめてロードするといったことも可能。  
+  
+### Unload(必須)  
+解放処理。  
+  
+### InstantiateObject(必須)  
+ロードしたオブジェクトを使用可能な状態にする。  
+GameObjectであれば、Instantiate。  
+Sceneであれば、LoadSceneAsync。  
+BGMであれば、ここで再生開始しても良い。  
+  
+### DestroyObject(必須)  
+InstantiateObjectで生成したインスタンスの破棄を行う。  
+  
+### OnInitialize  
+初期化処理。  
+一回だけ呼び出される。  
+  
+### OnCheckError  
+エラーチェック処理。  
+入力されたパラメーターにエラーがある場合、  
+渡された引数にエラー情報を追加すると、  
+エディタ上で確認できる他、起動時に実行時エラーとして検出できる。  
+```.cs
+// 第一引数：エラーメッセージ（必須）
+// 可変長引数：原因となったSerializeFieldがある場合、そのField名
+result.Add(new ErrorObject("Error Message.", nameof(_reasonMember)));
+```  
+  
+### OnDuplicatedAsset（エディタ用）  
+アセット複製時処理。  
+複製元が引数で渡されるため  
+複製時に引き継ぎたい値があればコピーできる。  
+  
+### OnChangeBehaviourTo（エディタ用）  
+Behaviour変更時処理。  
+変更後のBehaviourに引き継ぎたい値があればコピーできる。  
+  
