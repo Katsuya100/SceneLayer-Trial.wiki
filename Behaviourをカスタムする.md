@@ -149,6 +149,6 @@ result.Add(new ErrorObject("Error Message.", nameof(_reasonMember)));
   
 ### OnChangeBehaviourTo（エディタ用）  
 Behaviour変更時処理。  
-変更後のBehaviourに引き継ぎたい値があればコピーできる。 
+変更後のTransitionBehaviourに引き継ぎたい値があればコピーできる。 
 
 # Loaderのカスタム
