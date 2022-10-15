@@ -74,7 +74,7 @@ OnEntry～OnExitの間、毎フレーム呼ばれる。
 |  OnPreChildTransit  |  子Layerの遷移開始前  |  遷移先と遷移元の親Layer  |
 |  OnChildTransit  |  子Layerの遷移中  |  遷移先と遷移元の親Layer  |
 |  OnPostChildTransit  |  子Layerの遷移終了後  |  遷移先と遷移元の親Layer  |
-
+  
 遷移中 … OnExitからOnEntryの間  
 遷移開始前 … OnExit以前  
 遷移終了後 … OnEntry以降  
@@ -121,9 +121,15 @@ Transitionが有効な場合、この関数は毎フレームチェックされ�
 コルーチンになっており、このコールバックが完了するまで遷移は完了しない。  
 そのため、遷移が完了するまでに行っておきたい処理があればここに記載する。  
   
-OnPreTransitは、遷移開始前(LayerBehaviour.OnExit以前)に呼び出される。  
-OnPostTransitは、遷移完了後(LayerBehaviour.OnEntry以降)に呼び出される。  
-OnTransitは、遷移中（LayerBehaviour.OnExitとLayerBehaviour.OnEntryの間）に呼び出される。  
+|  イベント関数  |  タイミング  |
+| ---- | ---- |
+|  OnPreTransit  |  遷移開始前  |
+|  OnTransit  |  遷移中  |
+|  OnPostTransit  |  遷移終了後  |
+  
+遷移中 … OnExitからOnEntryの間  
+遷移開始前 … OnExit以前  
+遷移終了後 … OnEntry以降   
   
 ### OnCheckError  
 エラーチェック処理。  
