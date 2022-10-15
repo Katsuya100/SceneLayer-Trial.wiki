@@ -32,8 +32,7 @@ Layerは一画面の単位を表すデータですので、
 3. Scriptを開き、好きな処理を記載する。  
 4. Layerを作成し、Inspectorから `BehaviourType` を選択  
 5. 先程作ったScriptを設定する。  
-![image](https://user-images.githubusercontent.com/33303650/195982832-a3bde090-4db4-4852-990e-8dc1f816bfc6.png)
-
+![image](https://user-images.githubusercontent.com/33303650/195983004-d09a16ba-4c6d-4a07-ac7d-70ca5ec71838.png)
 
 ## イベント関数
 ### OnInitialize  
@@ -172,9 +171,9 @@ Loaderは登録されたLayerにおける画面要素をロード、生成、破
 2. Loaderの名前を入力（ `AssetLoader` 等）  
 3. Scriptを開き、好きな処理を記載する。  
 4. LayerのInspectorを開く  
-5. Loaderを作成し、`BehaviourType`を選択  
+5. [+]ボタンからLoaderを作成し、`BehaviourType`を選択  
 5. 先程作ったScriptを設定する。  
-![image](https://user-images.githubusercontent.com/33303650/195982891-ceb9cac3-e360-41fe-a5ab-1244afb8c93f.png)
+![image](https://user-images.githubusercontent.com/33303650/195983044-a0b9eb89-ba68-4d36-a13c-5fea6dcfe224.png)
   
 ## イベント関数  
 ### GetInstance(必須)  
