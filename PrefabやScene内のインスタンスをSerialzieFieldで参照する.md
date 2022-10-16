@@ -4,7 +4,7 @@ Prefab/Scene/ScriptableObjectのインスタンスを跨いで参照を持ちた
 CrossReference<GameObject> _go;
 ```  
 
-すると、インスペクター上ではこのように表示される。
+すると、インスペクター上ではこのように表示される。  
 ![image](https://user-images.githubusercontent.com/33303650/196022004-62df90f2-f869-4895-8e95-a433f52e3474.png)  
 
 このフィールドにオブジェクトを挿入すると  
@@ -13,7 +13,7 @@ CrossReference<GameObject> _go;
 ![image](https://user-images.githubusercontent.com/33303650/196021824-91454361-a053-4879-bc47-c81a2d77cab3.png)  
 
 実行すると対象のオブジェクトのインスタンス化以降に、オブジェクト参照を取得できるようになる。  
-シーンのGameObjectを参照している場合、Inspector上ではシーンの参照とGlobalObjectIDが表示される。
+シーンのGameObjectを参照している場合、Inspector上ではシーンの参照とGlobalObjectIDが表示される。  
 ![image](https://user-images.githubusercontent.com/33303650/196022046-a1a27ce0-730b-491a-a8bd-28648bff81f3.png)  
 
 ## ScriptableObjectの場合の注意点  
