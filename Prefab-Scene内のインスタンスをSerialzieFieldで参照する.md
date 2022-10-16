@@ -9,3 +9,12 @@ CrossReference<GameObject> _go;
 インスタンスが登録される。  
 実行すると対象のオブジェクトのインスタンス化以降に、オブジェクト参照を取得できるようになる。  
 シーンのGameObjectを参照している場合、Inspector上ではシーンの参照とGlobalObjectIDが表示される。
+
+## ScriptableObjectの場合の注意点  
+ScriptableObjectをCrossReferenceに登録する場合、下記のように、メンバを設定しておく必要がある  
+```SubScriptableObject.cs
+[SerializeField]
+CrossReferenceRegisterObject _crossReferenceRegister;
+```  
+その後、対象ScriptableObjectのInspectorを開き、  
+[Register]ボタンをクリックしておく。 
