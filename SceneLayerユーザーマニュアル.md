@@ -50,7 +50,7 @@ overrideすることで高いカスタム性を発揮します。
 - [[SceneLayerEditorの操作方法]]
 - [[プリセットされたBehaviour]]
 - [[Behaviourをカスタムする]]
-- [[イベント実行順]]
+- [[システムイベントとその実行順序]]
 
 ### 応用
 - [[PrefabやScene内のインスタンスをSerialzieFieldで参照する]]
