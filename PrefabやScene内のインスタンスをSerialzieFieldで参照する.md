@@ -5,7 +5,7 @@ CrossReference<GameObject> _go;
 ```  
 
 すると、インスペクター上ではこのように表示される。  
-![image](https://user-images.githubusercontent.com/33303650/196022004-62df90f2-f869-4895-8e95-a433f52e3474.png)  
+![image](https://user-images.githubusercontent.com/33303650/196022255-8059938a-4e6c-4797-bbf3-da33fb581067.png)  
 
 このフィールドにオブジェクトを挿入すると  
 自動的に、 `CrossReferenceRegister` コンポーネントが生成され、  
@@ -13,10 +13,12 @@ CrossReference<GameObject> _go;
 ![image](https://user-images.githubusercontent.com/33303650/196021824-91454361-a053-4879-bc47-c81a2d77cab3.png)  
 
 実行すると対象のオブジェクトのインスタンス化以降に、オブジェクト参照を取得できるようになる。  
-シーンのGameObjectを参照している場合、Inspector上ではシーンの参照とGlobalObjectIDが表示される。  
-![image](https://user-images.githubusercontent.com/33303650/196022046-a1a27ce0-730b-491a-a8bd-28648bff81f3.png)  
 
-## ScriptableObjectの場合の注意点  
+## 注意点
+シーンのGameObjectを参照しており、また該当のシーンが開かれていない場合、Inspector上ではシーンの参照とGlobalObjectIDが表示される。  
+![image](https://user-images.githubusercontent.com/33303650/196022299-0b6e5c36-cf44-49fd-9887-0c88c7ae93d6.png)  
+
+## ScriptableObjectの場合  
 ScriptableObjectをCrossReferenceに登録する場合、下記のように、メンバを設定しておく必要がある  
 ```SampleScriptableObject.cs
 [SerializeField]
