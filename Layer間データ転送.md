@@ -1,8 +1,8 @@
 Layer間のTransitionに乗せてデータを転送する方法について紹介します。  
-まず、データを受け渡したいLayer同士をTransitionでつなぎます。  
+まず、データを受け渡したい `Layer` 同士を `Transition` でつなぎます。  
 ![image](https://user-images.githubusercontent.com/33303650/196023697-b9df4d7b-8158-415a-9aad-558199f4a808.png)
 
-LayerはそれぞれBehaviourをカスタムしておきます。  
+Layerは `LayerBehaviour` をカスタムしておきます。  
 ![image](https://user-images.githubusercontent.com/33303650/196023822-0080b4d3-b682-485d-b52f-2aa44301a235.png)
 
 データを送信するLayerBehaviourのメンバに `LayerOutputAttribute` を設定します。  
