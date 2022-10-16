@@ -17,7 +17,7 @@ int _output;
 int _input;
 ```
   
-Transitionを選択しインスペクターを開きます。  
+`Transition` を選択しインスペクターを開きます。  
 [Out/In Mapping]を開くと、値のマッピングメニューが表示されます。  
 ![image](https://user-images.githubusercontent.com/33303650/196023870-0400b475-a131-445e-9044-6a6631822ff3.png)  
 
