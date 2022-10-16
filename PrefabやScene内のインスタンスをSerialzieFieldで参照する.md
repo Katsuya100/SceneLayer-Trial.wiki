@@ -23,5 +23,5 @@ ScriptableObjectをCrossReferenceに登録する場合、下記のように、�
 CrossReferenceRegisterObject _crossReferenceRegister;
 ```  
 その後、対象ScriptableObjectのInspectorを開き、  
-[Register]ボタンをクリックしておく。 
+[Register]ボタンをクリックしておく。   
 ![image](https://user-images.githubusercontent.com/33303650/196022138-e272690d-662a-4aa0-ae49-692bc1a0f1bc.png)
