@@ -1,4 +1,4 @@
-Layer間のTransitionに乗せてデータを転送する方法について紹介します。
+Layer間のTransitionに乗せてデータを転送する方法について紹介します。  
 まず、データを受け渡したいLayer同士をTransitionでつなぎます。  
 ![image](https://user-images.githubusercontent.com/33303650/196023697-b9df4d7b-8158-415a-9aad-558199f4a808.png)
 
