@@ -5,6 +5,8 @@ SceneLayerの使い始めの学習用途では十分な機能を持っている�
 
 # LayerBehaviour
 ## LayerBehaviour
+`Layer`の共通基底クラスです。  
+アセットをLoadだけして、何もしない場合はこれを指定してください。  
 
 # TransitionBehaviour
 ## Trigger 
