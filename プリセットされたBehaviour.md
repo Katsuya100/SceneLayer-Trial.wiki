@@ -31,7 +31,7 @@ uGUIの `Button` コンポーネントと一緒に`Trigger Button`コンポー�
 コードからの設定が面倒なときに便利です。  
 
 ## BackKey
-バックキーを押下すると実行される `Transition` です。
+バックキーを押下すると実行される `Transition` です。  
 ![image](https://user-images.githubusercontent.com/33303650/196199238-782f9767-13a2-4741-a97c-0252966d489b.png)
 
 # LoaderBehaviour
