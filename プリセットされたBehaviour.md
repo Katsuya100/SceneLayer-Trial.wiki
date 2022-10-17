@@ -8,12 +8,12 @@ SceneLayerの使い始めの学習用途では十分な機能を持っている�
 
 # TransitionBehaviour
 ## Trigger 
+![image](https://user-images.githubusercontent.com/33303650/196198183-fb96f341-9cbb-420a-ac14-9dfc8bfc1a1c.png)
 トリガー文字列の発行を起点にした`Transition`です。  
 AnimatorのTriggerのような挙動を行います。  
   
-SceneLayerEditorでTriggerの`Transition`を選択し  
-Inspectorからパラメーターを指定します。  
-![image](https://user-images.githubusercontent.com/33303650/196198183-fb96f341-9cbb-420a-ac14-9dfc8bfc1a1c.png)
+SceneLayerEditorでTriggerの`Transition`を選択し、Inspectorからパラメーターを指定できます。  
+![image](https://user-images.githubusercontent.com/33303650/196200280-5d1f210c-082d-4caf-9db5-9d122effdae8.png)  
   
 | パラメーター | 説明 |  
 | -- | -- |
@@ -32,8 +32,19 @@ uGUIの `Button` コンポーネントと一緒に`Trigger Button`コンポー�
 
 ## BackKey
 バックキーを押下すると実行される `Transition` です。  
-![image](https://user-images.githubusercontent.com/33303650/196199238-782f9767-13a2-4741-a97c-0252966d489b.png)
+![image](https://user-images.githubusercontent.com/33303650/196199238-782f9767-13a2-4741-a97c-0252966d489b.png)  
+パラメーターはありません。  
 
 # LoaderBehaviour
 ## SceneLoader
+BuildSettingsに登録されたシーンを`Load`します。  
+![image](https://user-images.githubusercontent.com/33303650/196200499-19c671d9-22ec-4f1b-9076-d09acc7a75a1.png)  
+SceneLayerEditorでSceneLoaderの設定された`Layer`を選択しInspectorからパラメーターを指定できます。  
+![image](https://user-images.githubusercontent.com/33303650/196200721-cbdf4ca6-50a5-4e8d-969b-544f7e9af324.png)  
+
+| パラメーター | 説明 |  
+| -- | -- |
+| Scene | シーン指定用プロパティ<br>ドラッグ&ドロップなどで表示したいシーンを指定する |  
+| Is Active Scene | アクティブシーンにする場合は<br>チェックを入れる |
+
 ## ResourcesPrefabLoader
