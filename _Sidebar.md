@@ -10,7 +10,8 @@
 - [[SceneLayerEditorの操作方法]]
 - [[プリセットされたBehaviour]]
 - [[Behaviourをカスタムする]]
-- [[システムイベントとその実行順序]]
+- [[シーケンスイベント]]
+- [[システム内の処理の実行順序]]
 
 ### 応用
 - [[PrefabやScene内のインスタンスをSerialzieFieldで参照する]]
