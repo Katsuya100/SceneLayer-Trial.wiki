@@ -25,12 +25,14 @@ Trigger.Set([トリガー文字列]);
 ```  
 
 ### TriggerButtonコンポーネント
-![image](https://user-images.githubusercontent.com/33303650/196198905-fbeab71d-402a-410e-a738-2772556218e1.png)
+![image](https://user-images.githubusercontent.com/33303650/196199042-9185b370-a4b2-4bea-bbd4-707bf1f60d6f.png)  
 uGUIの `Button` コンポーネントと一緒に`Trigger Button`コンポーネントを追加すると、  
 ボタン押下時に自動的に`Trigger.Set([トリガー文字列])`が実行されます。  
 コードからの設定が面倒なときに便利です。  
 
 ## BackKey
+バックキーを押下すると実行される `Transition` です。
+![image](https://user-images.githubusercontent.com/33303650/196199238-782f9767-13a2-4741-a97c-0252966d489b.png)
 
 # LoaderBehaviour
 ## SceneLoader
