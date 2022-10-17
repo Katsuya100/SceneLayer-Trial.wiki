@@ -1,5 +1,5 @@
 Playモード中、想定通りのLoad状況になっているか確認することができます。  
-Playモードで`SceneLayerController`コンポーネントのInspectorを開きます。  
+Playモードで`SceneLayerController`のInspectorを開きます。  
 ![image](https://user-images.githubusercontent.com/33303650/196221904-f4def164-5af5-4ae0-ba66-5788f8638be0.png)  
 LoadViewコンポーネントが生成されており、Loadステータスの確認ができます。  
 ここで表示されているステータスは下記に記載します。  
