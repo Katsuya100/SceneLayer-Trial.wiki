@@ -55,5 +55,6 @@ SceneLayerEditorで`ResourcePrefabLoader`の設定された`Layer`を選択しIn
 | パラメーター | 説明 |  
 | -- | -- |
 | Prefab | Prefab指定用プロパティ<br>ドラッグ&ドロップなどで表示したいPrefabを指定する。 |  
-| Parent | 親にしたいGameObjectをドラッグ&ドロップで指定する。<br>[[CrossReference|PrefabやScene内のインスタンスをSerialzieFieldで参照する]]で参照しているため、シーンやPrefabを跨いで参照を保持できる。 |
+| Parent | 親にしたいGameObjectをドラッグ&ドロップで指定する。<br>CrossReferenceで参照しているため、シーンやPrefabを跨いで参照を保持できる。 |
+※CrossReferenceについては[[こちら|PrefabやScene内のインスタンスをSerialzieFieldで参照する]]。
   
