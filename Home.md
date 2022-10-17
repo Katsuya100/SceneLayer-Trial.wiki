@@ -2,5 +2,5 @@
   
 **developed by Katuusagi(Katsuya100).**  
   
-[[日本語|SceneLayerユーザーマニュアル]]  
+[[日本語|[トップ]SceneLayerユーザーマニュアル]]  
 English
