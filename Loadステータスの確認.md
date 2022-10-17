@@ -1,7 +1,7 @@
-Playモード中、想定通りのロード状況になっているか確認することができます。  
+Playモード中、想定通りのLoad状況になっているか確認することができます。  
 Playモードで`SceneLayerController`コンポーネントをアタッチしているGameObjectのInspectorを開きます。  
 ![image](https://user-images.githubusercontent.com/33303650/196221904-f4def164-5af5-4ae0-ba66-5788f8638be0.png)  
-LoadViewコンポーネントが生成されており、ロードステータスの確認ができます。  
+LoadViewコンポーネントが生成されており、Loadステータスの確認ができます。  
 ここで表示されているステータスは下記に記載します。  
   
 | ステータス | 説明 |  
