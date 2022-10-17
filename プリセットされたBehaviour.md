@@ -8,9 +8,9 @@ SceneLayerの使い始めの学習用途では十分な機能を持っている�
 
 # TransitionBehaviour
 ## Trigger 
-![image](https://user-images.githubusercontent.com/33303650/196198183-fb96f341-9cbb-420a-ac14-9dfc8bfc1a1c.png)
-トリガー文字列の発行を起点にした`Transition`です。  
+トリガー文字列の発行を検知して`Transition`を実行します。  
 AnimatorのTriggerのような挙動を行います。  
+![image](https://user-images.githubusercontent.com/33303650/196198183-fb96f341-9cbb-420a-ac14-9dfc8bfc1a1c.png)
   
 SceneLayerEditorでTriggerの`Transition`を選択し、Inspectorからパラメーターを指定できます。  
 ![image](https://user-images.githubusercontent.com/33303650/196200280-5d1f210c-082d-4caf-9db5-9d122effdae8.png)  
@@ -31,7 +31,7 @@ uGUIの `Button` コンポーネントと一緒に`Trigger Button`コンポー�
 コードからの設定が面倒なときに便利です。  
 
 ## BackKey
-バックキーを押下すると実行される `Transition` です。  
+バックキーの押下を検知して`Transition`を実行します。  
 ![image](https://user-images.githubusercontent.com/33303650/196199238-782f9767-13a2-4741-a97c-0252966d489b.png)  
 パラメーターはありません。  
 
@@ -48,3 +48,12 @@ SceneLayerEditorでSceneLoaderの設定された`Layer`を選択しInspectorか�
 | Is Active Scene | アクティブシーンにする場合は<br>チェックを入れる |
 
 ## ResourcesPrefabLoader
+Resourcesフォルダ以下のPrefabをロードします。  
+![image](https://user-images.githubusercontent.com/33303650/196201493-b94216fb-969d-4537-8d88-d8ea21629c8e.png)  
+SceneLayerEditorで`ResourcePrefabLoader`の設定された`Layer`を選択しInspectorからパラメーターを指定できます。  
+
+| パラメーター | 説明 |  
+| -- | -- |
+| Prefab | Prefab指定用プロパティ<br>ドラッグ&ドロップなどで表示したいPrefabを指定する。 |  
+| Parent | 親にしたいGameObjectをドラッグ&ドロップで指定する。<br>CrossReferenceで参照しているため、シーンやPrefabを跨いで参照を保持できる。 |
+  
