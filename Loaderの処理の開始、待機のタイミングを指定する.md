@@ -24,6 +24,6 @@ Destroy処理の待機タイミングを調整したい場合は、[Load > Wait 
 ※タイミングについて詳しくは[[シーケンスイベント]]をご確認ください。
 
 特殊な状態として下記画像のように設定された場合があります。  
-![image](https://user-images.githubusercontent.com/33303650/196207357-f9dac171-ece5-4fc7-a73f-8a73e70ac2e6.png)
+![image](https://user-images.githubusercontent.com/33303650/196207357-f9dac171-ece5-4fc7-a73f-8a73e70ac2e6.png)  
 `Load`が走る前に`Instantiate`が実行される設定になっています。
 この場合、FailSafeによって自動的に`Load`が呼び出され、直後にInstantiateが実行されます。  
