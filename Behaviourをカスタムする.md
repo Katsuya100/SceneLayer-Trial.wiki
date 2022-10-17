@@ -80,6 +80,7 @@ OnEntry～OnExitの間、毎フレーム呼ばれる。
 遷移中 … OnExitからOnEntryの間  
 遷移開始前 … OnExit以前  
 遷移終了後 … OnEntry以降  
+より詳しくは[[こちら|シーケンスイベント]]を参照してください。
   
 ### OnCheckError  
 エラーチェック処理。  
@@ -138,6 +139,7 @@ Transitionが有効な場合、この関数は毎フレームチェックされ�
 遷移中 … OnExitからOnEntryの間  
 遷移開始前 … OnExit以前  
 遷移終了後 … OnEntry以降   
+より詳しくは[[こちら|シーケンスイベント]]を参照してください。
   
 ### OnCheckError  
 エラーチェック処理。  
