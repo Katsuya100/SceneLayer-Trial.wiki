@@ -1,5 +1,5 @@
 Prefab/Scene/ScriptableObjectのインスタンスを跨いで参照を持ちたい場合、`CrossReference` クラスを利用します。  
-この手法は、ロードする予定のPrefabのインスタンスを、Layerに参照させることも可能です。  
+この手法は、ロードする予定のPrefabのインスタンスを、Layerに参照させる際にも有効です。  
 
 ```SampleBehaviour.cs
 [SerializeField]
