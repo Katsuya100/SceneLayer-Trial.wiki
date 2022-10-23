@@ -37,42 +37,62 @@ SceneLayerのシーン遷移を組むためにはScene Layer Editorを使用し�
 3. SceneLayerEditorが開く。  
 ![image](https://user-images.githubusercontent.com/33303650/197382662-e0e2b055-03f0-40d6-bb4b-0b3c2f3ed3e3.png)
   
-# Layerの作成  
+# Layer  
 `Layer` とは、画面表示の単位のことを指します。  
+画面上の表示物の統括を主な役割としています。  
+また、[[Layerをカスタムすれば|Behaviourをカスタムする]]ゲームコードの実装が可能になります。    
   
+## Layerの作成
 1. SceneLayerEditorの何も配置されていない場所で[右クリック > Add Layer]を選択。  
 ![image](https://user-images.githubusercontent.com/33303650/197382788-f96cf006-11a0-48ee-84c2-0ec46b0a223f.png)
 2. ノードが生成される。  
 ![image](https://user-images.githubusercontent.com/33303650/197382817-4e5baa3e-b9dc-4d3f-ba0e-6c6db2c21e42.png)
 
-このノードを`Layer`と呼びます。  
-`Layer`を作成すると、Layerの実体となるScriptableObjectが生成されます。
+このノードが`Layer`です。  
+`Layer`を作成すると、実体となるScriptableObjectがProject上に作成されます。
 
 ## Layerの編集
 ![image](https://user-images.githubusercontent.com/33303650/197382898-00f0356a-f579-45f6-a59e-dd29a2b7301b.png)  
 LayerをクリックするとProject上の実態が選択され、Inspector上に編集画面が表示されます。
 
-|  プロパティ  |  説明  |
+|  パラメーター  |  説明  |
 |  --  |  --  |
+|Active|Layerの有効状態。<br>チェックを外すと無効なLayerになる。|
 |BeheviourType|Layerの型を指定する。<br>カスタムしたスクリプトを指定できる。<br>([[Behaviourをカスタムする]]を参照。)|
 |Name|Layerの名前を指定する|
-|PreviewLayer|Layerをプレビューする。<br>製品版専用機能。<br>([[Layerのプレビュー]])|
-|+|Loaderを追加する。<br>[Loaderの作成](#Loaderの作成)を参照。|
-
+|PreviewLayer|Layerをプレビューする。<br>製品版専用機能。<br>([[Layerのプレビュー(製品版のみ)]]を参照。)|
+|+|Loaderを追加する。<br>画面上にオブジェクトを表示するにはLoaderを使う。<br>([Loaderの作成](#Loaderの作成)を参照。)|
 
 ## 子Layerの作成
 Layerをダブルクリックすると子レイヤーの作成が行われます。  
 SceneLayerEditorの上部のバーから親レイヤーの編集画面に戻れます。  
 ![image](https://user-images.githubusercontent.com/33303650/197382843-a1183ae3-d4dd-4bd5-8f08-f51358473f61.png)
   
-# Transitionの作成  
-Transitionとは画面遷移を指す。  
+# Transition 
+`Transition`とは画面遷移を指します。  
+`Transition`によって`Layer`と`Layer`をつなぐと、`Layer`間を遷移できるようになり画面上の表示物を変更できるようになります。  
   
+## Transitionの作成
 1. SceneLayerEditorのLayer上で[右クリック > Create Transition]を選択。  
+![image](https://user-images.githubusercontent.com/33303650/197383270-ef2cb195-29a1-4984-aee1-1a48167eff7f.png)
 2. 他のLayerを選択  
 3. Layer間が矢印で結ばれる。  
-これをTransitionと呼ぶ。  
+![image](https://user-images.githubusercontent.com/33303650/197383291-1f34f462-55a4-4866-91f8-7e91caaa0913.png)　　
+　　
+この矢印をTransitionと呼びます。  
   
+## Transitionの編集
+![image](https://user-images.githubusercontent.com/33303650/197383774-74f4ed4d-d931-4965-902b-99267160f0cc.png)  
+`Transition`をクリックするとProject上の実態が選択され、Inspector上に編集画面が表示されます。  
+
+|  パラメーター  |  説明  |
+|  --  |  --  |
+|Active|Transitionの有効状態。<br>チェックを外すと無効なTransitionになる。|
+|BeheviourType|Transitionの型を指定する。<br>カスタムしたスクリプトを指定できる。<br>([[Behaviourをカスタムする]]を参照。)|
+|Out/In Mapping|Transitionを介してLayer間のデータ転送を設定できる。<br>([[Layer間データ転送]]を参照。)|
+
+`Trigger`などのでプリセットの`Transition`については[[プリセットされたBehaviour]]を参照してください。
+
 # Loaderの作成  
 Loaderとはアセットをロードする機能を指す。  
   
