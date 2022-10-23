@@ -47,7 +47,7 @@ overrideすることで高いカスタム性を発揮します。
 ### 基本
 - [[クイックスタート]]
 - [[インストール方法]]*
-- [[SceneLayerEditorの操作方法]]*
+- [[SceneLayerEditorの操作方法]]
 - [[プリセットされたBehaviour]]
 - [[Behaviourをカスタムする]]
 - [[シーケンスイベント]]
