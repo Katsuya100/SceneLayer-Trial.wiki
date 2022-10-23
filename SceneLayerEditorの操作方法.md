@@ -35,7 +35,7 @@ SceneLayerのシーン遷移を組むためにはScene Layer Editorを使用し�
 2. Inspectorから `Open Scene Layer Editor` を選択。  
 ![image](https://user-images.githubusercontent.com/33303650/197382439-36f60ecc-886d-454c-ab98-bcca01ae8cac.png)  
 3. SceneLayerEditorが開く。  
-![image](https://user-images.githubusercontent.com/33303650/197382494-e7bb28ed-2659-4e44-ab28-9b93f84ac389.png)  
+![image](https://user-images.githubusercontent.com/33303650/197382662-e0e2b055-03f0-40d6-bb4b-0b3c2f3ed3e3.png)
   
 # Layerの作成  
 Layerとは、画面表示の単位のことを指す。  
