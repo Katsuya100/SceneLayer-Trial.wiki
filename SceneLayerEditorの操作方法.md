@@ -70,7 +70,8 @@ SceneLayerEditorの上部のバーから親レイヤーの編集画面に戻れ�
   
 # Transition 
 `Transition`とは画面遷移を指します。  
-`Transition`によって`Layer`と`Layer`をつなぐと、`Layer`間を遷移できるようになり画面上の表示物を変更できるようになります。  
+`Transition`によって`Layer`と`Layer`をつなぐと、`Layer`間を遷移できるようになります。  
+この機能によって、Hierarchyのオブジェクトを変更できます。  
   
 ## Transitionの作成
 1. SceneLayerEditorのLayer上で[右クリック > Create Transition]を選択。  
