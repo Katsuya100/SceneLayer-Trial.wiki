@@ -5,7 +5,7 @@ SceneLayerでは、`Transition`などの非同期イベントは、IEnumerator�
 [Player Settings > Scripting Define Symbols] に `ENABLE_LAYER_ASYNC` を追加しましょう。  
 ![image](https://user-images.githubusercontent.com/33303650/197379877-651e3146-a8ed-4135-a774-e15acc8ea392.png)  
   
-[[`IEnumerator` を返却しているコルーチンイベント|]]が`LayerAsync` を返却するようになります。  
+[[`IEnumerator` を返却しているコルーチンイベント|シーケンスイベント]]が`LayerAsync` を返却するようになります。  
 これらは `async/await` で処理できます。  
 
 例：  
