@@ -78,8 +78,8 @@ SceneLayerEditorの上部のバーから親レイヤーの編集画面に戻れ�
 ![image](https://user-images.githubusercontent.com/33303650/197383270-ef2cb195-29a1-4984-aee1-1a48167eff7f.png)
 2. 他のLayerを選択  
 3. Layer間が矢印で結ばれる。  
-![image](https://user-images.githubusercontent.com/33303650/197383291-1f34f462-55a4-4866-91f8-7e91caaa0913.png)　　
-　　
+![image](https://user-images.githubusercontent.com/33303650/197383291-1f34f462-55a4-4866-91f8-7e91caaa0913.png)  
+  
 この矢印をTransitionと呼びます。  
   
 ## Transitionの編集
