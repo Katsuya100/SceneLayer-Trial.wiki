@@ -124,7 +124,9 @@ Load、Instantiate、Destroy、Unloadを担当します。
 |Name|Loaderの名前を設定する。|
 |Advanced Options|より高レベルな機能。|
 
-- Advanced Options
+`SceneLoader`などのプリセットされた`Loader`については[[プリセットされたBehaviour]]を参照してください。
+
+### Advanced Options
 
 ![image](https://user-images.githubusercontent.com/33303650/197384691-ac9d0c0e-3829-4a89-b83f-1c3d5e948075.png)
 
@@ -143,5 +145,3 @@ Load、Instantiate、Destroy、Unloadを担当します。
 |Unload.Start|Unloadを開始するタイミングをシーケンスイベントで指定する。<br>([[Loaderの処理の開始、待機のタイミングを指定する]]を参照。)|
 |Unload.Wait For Complete|Unloadを待機するタイミングをシーケンスイベントで指定する。<br>([[Loaderの処理の開始、待機のタイミングを指定する]]を参照。)|
 |Dependence Loader|複数のLoaderがあるときに利用可能。<br>依存しているLoaderを指定できる。<br>依存を指定すると、依存先が完了するまでLoaderを待機させる。|
-
-`SceneLoader`などのプリセットされた`Loader`については[[プリセットされたBehaviour]]を参照してください。
