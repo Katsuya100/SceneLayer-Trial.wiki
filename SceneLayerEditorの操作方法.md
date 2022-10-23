@@ -38,14 +38,32 @@ SceneLayerのシーン遷移を組むためにはScene Layer Editorを使用し�
 ![image](https://user-images.githubusercontent.com/33303650/197382662-e0e2b055-03f0-40d6-bb4b-0b3c2f3ed3e3.png)
   
 # Layerの作成  
-Layerとは、画面表示の単位のことを指す。  
+`Layer` とは、画面表示の単位のことを指します。  
   
 1. SceneLayerEditorの何も配置されていない場所で[右クリック > Add Layer]を選択。  
+![image](https://user-images.githubusercontent.com/33303650/197382788-f96cf006-11a0-48ee-84c2-0ec46b0a223f.png)
 2. ノードが生成される。  
-これをLayerと呼ぶ。  
-  
-Layerをダブルクリックすると子レイヤーの作成が行われる。  
-SceneLayerEditorの上部のバーから親レイヤーの編集画面に戻れる。  
+![image](https://user-images.githubusercontent.com/33303650/197382817-4e5baa3e-b9dc-4d3f-ba0e-6c6db2c21e42.png)
+
+このノードを`Layer`と呼びます。  
+`Layer`を作成すると、Layerの実体となるScriptableObjectが生成されます。
+
+## Layerの編集
+![image](https://user-images.githubusercontent.com/33303650/197382898-00f0356a-f579-45f6-a59e-dd29a2b7301b.png)  
+LayerをクリックするとProject上の実態が選択され、Inspector上に編集画面が表示されます。
+
+|  プロパティ  |  説明  |
+|  --  |  --  |
+|BeheviourType|Layerの型を指定する。<br>カスタムしたスクリプトを指定できる。<br>([[Behaviourをカスタムする]]を参照。)|
+|Name|Layerの名前を指定する|
+|PreviewLayer|Layerをプレビューする。<br>製品版専用機能。<br>([[Layerのプレビュー]])|
+|+|Loaderを追加する。<br>[Loaderの作成](#Loaderの作成)を参照。|
+
+
+## 子Layerの作成
+Layerをダブルクリックすると子レイヤーの作成が行われます。  
+SceneLayerEditorの上部のバーから親レイヤーの編集画面に戻れます。  
+![image](https://user-images.githubusercontent.com/33303650/197382843-a1183ae3-d4dd-4bd5-8f08-f51358473f61.png)
   
 # Transitionの作成  
 Transitionとは画面遷移を指す。  
