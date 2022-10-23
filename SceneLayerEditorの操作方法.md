@@ -37,7 +37,7 @@ SceneLayerのシーン遷移を組むためにはScene Layer Editorを使用し�
 3. SceneLayerEditorが開く。  
 ![image](https://user-images.githubusercontent.com/33303650/197382494-e7bb28ed-2659-4e44-ab28-9b93f84ac389.png)  
   
-### Layerの作成  
+# Layerの作成  
 Layerとは、画面表示の単位のことを指す。  
   
 1. SceneLayerEditorの何も配置されていない場所で[右クリック > Add Layer]を選択。  
@@ -47,7 +47,7 @@ Layerとは、画面表示の単位のことを指す。
 Layerをダブルクリックすると子レイヤーの作成が行われる。  
 SceneLayerEditorの上部のバーから親レイヤーの編集画面に戻れる。  
   
-### Transitionの作成  
+# Transitionの作成  
 Transitionとは画面遷移を指す。  
   
 1. SceneLayerEditorのLayer上で[右クリック > Create Transition]を選択。  
@@ -55,7 +55,7 @@ Transitionとは画面遷移を指す。
 3. Layer間が矢印で結ばれる。  
 これをTransitionと呼ぶ。  
   
-### Loaderの作成  
+# Loaderの作成  
 Loaderとはアセットをロードする機能を指す。  
   
 1. SceneLayerEditorのLayerを選択。  
