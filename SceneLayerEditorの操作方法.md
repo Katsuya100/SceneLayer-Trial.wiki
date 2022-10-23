@@ -38,8 +38,8 @@ SceneLayerのシーン遷移を組むためにはScene Layer Editorを使用し�
 ![image](https://user-images.githubusercontent.com/33303650/197382662-e0e2b055-03f0-40d6-bb4b-0b3c2f3ed3e3.png)
   
 # Layer  
-`Layer` とは、画面表示の単位のことを指します。  
-画面上のオブジェクト管理を主な役割としています。  
+`Layer` とは、一画面の単位のことを指します。  
+一画面内のゲームシステムや、オブジェクト管理を主な役割としています。  
 また、[[Layerをカスタムすれば|Behaviourをカスタムする]]ゲームコードの実装が可能になります。    
   
 ## Layerの作成
