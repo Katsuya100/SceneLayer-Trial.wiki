@@ -90,13 +90,55 @@ SceneLayerEditorの上部のバーから親レイヤーの編集画面に戻れ�
 |Active|Transitionの有効状態。<br>チェックを外すと無効なTransitionになる。|
 |BeheviourType|Transitionの型を指定する。<br>カスタムしたスクリプトを指定できる。<br>([[Behaviourをカスタムする]]を参照。)|
 |Out/In Mapping|Transitionを介してLayer間のデータ転送を設定できる。<br>([[Layer間データ転送]]を参照。)|
+|+|同じ遷移元/遷移先を持つTransitionを作成する。|
+|-|Transitionを削除する。|
 
-`Trigger`などのでプリセットの`Transition`については[[プリセットされたBehaviour]]を参照してください。
+`Trigger`などのプリセットされた`Transition`については[[プリセットされたBehaviour]]を参照してください。
 
-# Loaderの作成  
-Loaderとはアセットをロードする機能を指す。  
-  
+## AnyからTransitionをつなぐと
+![image](https://user-images.githubusercontent.com/33303650/197384260-147b0741-7c7f-4c1d-87a8-2fae436e87d7.png)  
+`Any`から`Transition`をつなぐと、すべての`Layer`から遷移できるようになります。  
+ただし`TransitionBehaviour`のScriptableObjectは1つしか生成されません。  
+そのため、どのLayerから遷移しても、必ず同じ`Transition`を使用します。  
+
+# Loader 
+`Loader`とはアセットをLoadする機能を指します。  
+Load、Instantiate、Destroy、Unloadを担当します。  
+
+## Loaderの作成
 1. SceneLayerEditorのLayerを選択。  
 2. Inspector上の[+]ボタンを選択  
+![image](https://user-images.githubusercontent.com/33303650/197384528-6e9bd2c6-a7d7-4fdc-bc3d-791911366aee.png)
 3. Inspector上に項目が増える。  
-これをLoaderと呼ぶ。  
+
+ここで増えた項目を`Loader`と呼びます。  
+`Loader`を作成すると、実体となるScriptableObjectがProject上に作成されます。
+
+## Loaderの編集
+![image](https://user-images.githubusercontent.com/33303650/197384476-a43575a7-0a40-4337-b434-1cd1926d141f.png)
+
+|  パラメーター  |  説明  |
+|  --  |  --  |
+|BeheviourType|Loaderの型を指定する。<br>カスタムしたスクリプトを指定できる。<br>([[Behaviourをカスタムする]]を参照。)|
+|Name|Loaderの名前を設定する。|
+|Advanced Options|より高レベルな機能。|
+
+- Advanced Options
+![image](https://user-images.githubusercontent.com/33303650/197384691-ac9d0c0e-3829-4a89-b83f-1c3d5e948075.png)
+|  パラメーター  |  説明  |
+|  --  |  --  |
+|Receive Field|Instantiateしたオブジェクトを渡す変数を指定できる。<br>([[PrefabやScene内のインスタンスをSerialzieFieldで参照する]]を参照。)|
+|On Instantiated|Instantiateしたオブジェクトを渡す関数を指定できる。<br>([[PrefabやScene内のインスタンスをSerialzieFieldで参照する]]を参照。)|
+|On Destroyed|Destroyした通知を渡す変数を指定できる。<br>([[PrefabやScene内のインスタンスをSerialzieFieldで参照する]]を参照。)|
+|Load From|どのLayerでLoadを実行するかを指定できる。<br>指定されていないLayerに遷移した場合、Unloadされる。<br>([[プリロード]]を参照)|
+|Load.Start|Loadを開始するタイミングをシーケンスイベントで指定する。<br>([[Loaderの処理の開始、待機のタイミングを指定する]]を参照。)|
+|Load.Wait For Complete|Loadを待機するタイミングをシーケンスイベントで指定する。<br>([[Loaderの処理の開始、待機のタイミングを指定する]]を参照。)|
+|Instantiate.Start|Instantiateを開始するタイミングをシーケンスイベントで指定する。<br>([[Loaderの処理の開始、待機のタイミングを指定する]]を参照。)|
+|Instantiate.Wait For Complete|Instantiateを待機するタイミングをシーケンスイベントで指定する。<br>([[Loaderの処理の開始、待機のタイミングを指定する]]を参照。)|
+|Destroy.Start|Destroyを開始するタイミングをシーケンスイベントで指定する。<br>([[Loaderの処理の開始、待機のタイミングを指定する]]を参照。)|
+|Destroy.Wait For Complete|Destroyを待機するタイミングをシーケンスイベントで指定する。<br>([[Loaderの処理の開始、待機のタイミングを指定する]]を参照。)|
+|Unload.Start|Unloadを開始するタイミングをシーケンスイベントで指定する。<br>([[Loaderの処理の開始、待機のタイミングを指定する]]を参照。)|
+|Unload.Wait For Complete|Unloadを待機するタイミングをシーケンスイベントで指定する。<br>([[Loaderの処理の開始、待機のタイミングを指定する]]を参照。)|
+|Dependence Loader|複数のLoaderがあるときに利用可能。<br>依存しているLoaderを指定できる。<br>依存を指定すると、依存先が完了するまでLoaderを待機させる。|
+
+`SceneLoader`などのプリセットされた`Loader`については[[プリセットされたBehaviour]]を参照してください。
