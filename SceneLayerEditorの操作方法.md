@@ -125,7 +125,9 @@ Load、Instantiate、Destroy、Unloadを担当します。
 |Advanced Options|より高レベルな機能。|
 
 - Advanced Options
+
 ![image](https://user-images.githubusercontent.com/33303650/197384691-ac9d0c0e-3829-4a89-b83f-1c3d5e948075.png)
+
 |  パラメーター  |  説明  |
 |  --  |  --  |
 |Receive Field|Instantiateしたオブジェクトを渡す変数を指定できる。<br>([[PrefabやScene内のインスタンスをSerialzieFieldで参照する]]を参照。)|
