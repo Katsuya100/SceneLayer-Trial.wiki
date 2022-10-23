@@ -218,7 +218,7 @@ InstantiateObjectで生成したインスタンスの破棄を行う。
 // 第一引数：エラーメッセージ（必須）
 // 可変長引数：原因となったSerializeFieldがある場合、そのField名
 result.Add(new ErrorObject("Error Message.", nameof(_reasonMember)));
-```  
+```
   
 ### OnDuplicatedAsset（エディタ用）  
 アセット複製時処理。  
