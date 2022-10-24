@@ -41,7 +41,7 @@ SceneLayerのシーン遷移を組むためには`SceneLayerEditor`を使用し�
 ![image](https://user-images.githubusercontent.com/33303650/197505222-18c50b1f-8acc-4202-ad80-19d7c033ea1a.png)  
 |  機能名  |  説明  |
 |  --  |  --  |
-|Add Layer|`Layer`を追加する。<br>詳しくは[`Layer`](#Layer)を参照。|
+|Add Layer|`Layer`を追加する。<br>詳しくは[Layer](#Layer)を参照。|
 |Paste Layer|コピーした`Layer`を複製して貼り付ける。<br>コピー方法は[Layerの右クリックメニュー](#Layer)を参照。|
 |Focus Running Layer|Playモード用の機能。実行中の`Layer`にフォーカスする。|
 |Open Entry Scene|現在編集中のSceneLayerが関連づいているシーンを開く。<br>関連付けるには[ランタイム準備](#ランタイム準備)の手順を行う。|
@@ -52,7 +52,7 @@ SceneLayerのシーン遷移を組むためには`SceneLayerEditor`を使用し�
 また、[[Layerをカスタムすれば|Behaviourをカスタムする]]ゲームコードの実装が可能になります。    
   
 ## Layerの作成
-1. `SceneLayerEditor`の何も配置されていない場所で[右クリック > Add Layer]を選択。  
+1. `SceneLayerEditor`の何も配置されていない場所で`右クリック > Add Layer`を選択。  
 ![image](https://user-images.githubusercontent.com/33303650/197382788-f96cf006-11a0-48ee-84c2-0ec46b0a223f.png)
 2. ノードが生成される。  
 ![image](https://user-images.githubusercontent.com/33303650/197382817-4e5baa3e-b9dc-4d3f-ba0e-6c6db2c21e42.png)
@@ -92,7 +92,7 @@ SceneLayerのシーン遷移を組むためには`SceneLayerEditor`を使用し�
 この機能によって、Hierarchyのオブジェクトを変更できます。  
   
 ## Transitionの作成
-1. `SceneLayerEditor`上にある`Layer`上で[右クリック > Create Transition]を選択。  
+1. `SceneLayerEditor`上にある`Layer`上で`右クリック > Create Transition`を選択。  
 ![image](https://user-images.githubusercontent.com/33303650/197383270-ef2cb195-29a1-4984-aee1-1a48167eff7f.png)
 2. 他の`Layer`を選択  
 3. `Layer`間が矢印で結ばれる。  
@@ -132,7 +132,7 @@ SceneLayerのシーン遷移を組むためには`SceneLayerEditor`を使用し�
 
 ## Loaderの作成
 1. `SceneLayerEditor`上にある`Layer`を選択。  
-2. Inspector上の[+]ボタンを選択  
+2. Inspector上の`+`ボタンを選択  
 ![image](https://user-images.githubusercontent.com/33303650/197384528-6e9bd2c6-a7d7-4fdc-bc3d-791911366aee.png)
 3. Inspector上に項目が増える。  
 
