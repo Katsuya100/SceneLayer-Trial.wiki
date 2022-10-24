@@ -37,8 +37,7 @@ SceneLayerのシーン遷移を組むためにはScene Layer Editorを使用し�
 3. SceneLayerEditorが開く。  
 ![image](https://user-images.githubusercontent.com/33303650/197382662-e0e2b055-03f0-40d6-bb4b-0b3c2f3ed3e3.png)
   
-## メニュー
-### エディタ上の右クリックメニュー
+## エディタ上の右クリックメニュー
 ![image](https://user-images.githubusercontent.com/33303650/197505222-18c50b1f-8acc-4202-ad80-19d7c033ea1a.png)  
 |  機能名  |  説明  |
 |  --  |  --  |
@@ -46,21 +45,6 @@ SceneLayerのシーン遷移を組むためにはScene Layer Editorを使用し�
 |Paste Layer|コピーした`Layer`を複製して貼り付ける。<br>コピー方法は[Layerの右クリックメニュー](#Layer)を参照。|
 |Focus Running Layer|Playモード用の機能。実行中の`Layer`にフォーカスする。|
 |Open Entry Scene|現在編集中のSceneLayerが関連づいているシーンを開く。<br>関連付けるには[ランタイム準備](#ランタイム準備)の手順を行う。|
-
-### Layerの右クリックメニュー
-![image](https://user-images.githubusercontent.com/33303650/197506337-b23d150a-9d27-438a-9287-b12ce146c1f9.png)  
-|  機能名  |  説明  |
-|  --  |  --  |
-|Copy Layer|`Layer`をコピーする。<br>[エディタ上の右クリックメニュー](#エディタ上の右クリックメニュー)の`Paste Layer`を使って複製する。|
-|Remove Layer|`Layer`を削除する。|
-|Create Transition|`Transition`を作成する。<br>詳しくは[Transition](#Transition)を参照。|
-|Set Entry|最初に実行する`Layer`として設定する。|
-
-### Transitionの右クリックメニュー
-![image](https://user-images.githubusercontent.com/33303650/197506938-59bfdd39-fbb0-4de0-ac28-54cb77615b5e.png)  
-|  機能名  |  説明  |
-|  --  |  --  |
-|Disconnect Transition|`Transition`の接続を解除する。|
 
 # Layer  
 `Layer` とは、一画面の単位のことを指します。  
@@ -75,6 +59,15 @@ SceneLayerのシーン遷移を組むためにはScene Layer Editorを使用し�
 
 このノードが`Layer`です。  
 `Layer`を作成すると、実体となるScriptableObjectがProject上に作成されます。
+
+## Layerの右クリックメニュー
+![image](https://user-images.githubusercontent.com/33303650/197506337-b23d150a-9d27-438a-9287-b12ce146c1f9.png)  
+|  機能名  |  説明  |
+|  --  |  --  |
+|Copy Layer|`Layer`をコピーする。<br>[エディタ上の右クリックメニュー](#エディタ上の右クリックメニュー)の`Paste Layer`を使って複製する。|
+|Remove Layer|`Layer`を削除する。|
+|Create Transition|`Transition`を作成する。<br>詳しくは[Transition](#Transition)を参照。|
+|Set Entry|最初に実行する`Layer`として設定する。|
 
 ## Layerの編集
 ![image](https://user-images.githubusercontent.com/33303650/197382898-00f0356a-f579-45f6-a59e-dd29a2b7301b.png)  
@@ -106,7 +99,13 @@ SceneLayerEditorの上部のバーから親レイヤーの編集画面に戻れ�
 ![image](https://user-images.githubusercontent.com/33303650/197383291-1f34f462-55a4-4866-91f8-7e91caaa0913.png)  
   
 この矢印をTransitionと呼びます。  
-  
+
+## Transitionの右クリックメニュー
+![image](https://user-images.githubusercontent.com/33303650/197506938-59bfdd39-fbb0-4de0-ac28-54cb77615b5e.png)  
+|  機能名  |  説明  |
+|  --  |  --  |
+|Disconnect Transition|`Transition`の接続を解除する。|
+
 ## Transitionの編集
 ![image](https://user-images.githubusercontent.com/33303650/197383774-74f4ed4d-d931-4965-902b-99267160f0cc.png)  
 `Transition`をクリックするとProject上の実態が選択され、Inspector上に編集画面が表示されます。  
@@ -139,6 +138,17 @@ Load、Instantiate、Destroy、Unloadを担当します。
 
 ここで増えた項目を`Loader`と呼びます。  
 `Loader`を作成すると、実体となるScriptableObjectがProject上に作成されます。
+
+## Loaderの右クリックメニュー
+![image](https://user-images.githubusercontent.com/33303650/197539904-6f3213f7-3f1f-496f-a697-c21a824eebc9.png)  
+
+|  機能名  |  説明  |
+|  --  |  --  |
+|Move Up|`Loader`を上に移動する。|
+|Move Most Up|`Loader`を一番上に移動する。|
+|Move Down|`Loader`を下に移動する。|
+|Move Most Down|`Loader`を一番下に移動する。|
+|Duplicate|`Loader`を複製する。|
 
 ## Loaderの編集
 ![image](https://user-images.githubusercontent.com/33303650/197384476-a43575a7-0a40-4337-b434-1cd1926d141f.png)
