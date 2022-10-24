@@ -25,11 +25,11 @@ SceneLayerを使うためには、まずエディタ上でセットアップを�
 ![image](https://user-images.githubusercontent.com/33303650/197382242-33643300-e6d1-4314-9290-c1b3f918a727.png)  
 6. シーンを保存する。  
   
-# SceneLayerEditorの開き方
+# SceneLayerEditorの使い方
 SceneLayerのシーン遷移を組むためにはScene Layer Editorを使用します。
-下記の手順を踏むことでScene Layer Editorを開くことができます。
+ここでは、SceneLayerEditorの機能を一覧して解説していきます。  
 
-## 手順
+## 開き方
 1. `[SceneLayerプロジェクトフォルダ]/Editor/SceneLayerProject` を選択。  
 ![image](https://user-images.githubusercontent.com/33303650/197382452-7cf78a9f-44a2-4d14-9fd5-01996ad1b2b8.png)  
 2. Inspectorから `Open Scene Layer Editor` を選択。  
@@ -37,6 +37,31 @@ SceneLayerのシーン遷移を組むためにはScene Layer Editorを使用し�
 3. SceneLayerEditorが開く。  
 ![image](https://user-images.githubusercontent.com/33303650/197382662-e0e2b055-03f0-40d6-bb4b-0b3c2f3ed3e3.png)
   
+## メニュー
+### エディタ上の右クリックメニュー
+![image](https://user-images.githubusercontent.com/33303650/197505222-18c50b1f-8acc-4202-ad80-19d7c033ea1a.png)  
+|  機能名  |  説明  |
+|  --  |  --  |
+|Add Layer|`Layer`を追加する。<br>詳しくは[Layer](#Layer)を参照。|
+|Paste Layer|コピーした`Layer`を複製して貼り付ける。<br>コピー方法は[Layerの右クリックメニュー](#Layer)を参照。|
+|Focus Running Layer|Playモード用の機能。実行中の`Layer`にフォーカスする。|
+|Open Entry Scene|現在編集中のSceneLayerが関連づいているシーンを開く。<br>関連付けるには[ランタイム準備](#ランタイム準備)の手順を行う。|
+
+### Layerの右クリックメニュー
+![image](https://user-images.githubusercontent.com/33303650/197506337-b23d150a-9d27-438a-9287-b12ce146c1f9.png)  
+|  機能名  |  説明  |
+|  --  |  --  |
+|Copy Layer|`Layer`をコピーする。<br>[エディタ上の右クリックメニュー](#エディタ上の右クリックメニュー)の`Paste Layer`を使って複製する。|
+|Remove Layer|`Layer`を削除する。|
+|Create Transition|`Transition`を作成する。<br>詳しくは[Transition](#Transition)を参照。|
+|Set Entry|最初に実行する`Layer`として設定する。|
+
+### Transitionの右クリックメニュー
+![image](https://user-images.githubusercontent.com/33303650/197506938-59bfdd39-fbb0-4de0-ac28-54cb77615b5e.png)  
+|  機能名  |  説明  |
+|  --  |  --  |
+|Disconnect Transition|`Transition`の接続を解除する。|
+
 # Layer  
 `Layer` とは、一画面の単位のことを指します。  
 一画面内のゲームシステムや、オブジェクト管理を主な役割としています。  
