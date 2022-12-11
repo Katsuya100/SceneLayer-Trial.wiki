@@ -66,7 +66,7 @@ This ScriptableObject is the entity of `Layer`.
 ![image](https://user-images.githubusercontent.com/33303650/197506337-b23d150a-9d27-438a-9287-b12ce146c1f9.png)  
 |  Menu  |  Details  |
 |  --  |  --  |
-|Copy Layer|Copy `Layer`.<br>[Right-click menu on the editor](#Right-click-menu-on-the-editor)Duplicate it using `Paste Layer` from the [Right-click menu on the editor](#Right-click-menu-on-the-editor)|
+|Copy Layer|Copy `Layer`.<br>Duplicate it using `Paste Layer` from the [Right-click menu on the editor](#Right-click-menu-on-the-editor)|
 |Remove Layer|Remove `Layer`.|
 |Create Transition|Create `Transition`.<br>See [Transition](#Transition) for details.|
 |Set Entry|Set as the first `Layer` to be executed.|
