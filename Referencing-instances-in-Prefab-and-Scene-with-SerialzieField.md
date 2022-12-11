@@ -15,7 +15,8 @@ Inserting an object into this field automatically creates a `CrossReferenceRegis
 When executed, the object reference can be obtained after instantiation of the target object.  
 
 ## Note
-If a scene's GameObject is referenced and the corresponding scene is not open, the scene reference and GlobalObjectID will be displayed in the Inspector. 
+If a scene's GameObject is referenced and the corresponding scene is not open,
+the scene reference and GlobalObjectID will be displayed in the Inspector.  
 ![image](https://user-images.githubusercontent.com/33303650/196022299-0b6e5c36-cf44-49fd-9887-0c88c7ae93d6.png)  
 
 ## ScriptableObjectの場合  
