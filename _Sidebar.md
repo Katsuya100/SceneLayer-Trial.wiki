@@ -47,7 +47,7 @@
 
 ### Basic usage
 - [[Quick Start]]
-- [[How to Install]]*
+- [[How to Install]]
 - [[How to operate SceneLayerEditor]]
 - [[Preset Behaviour]]
 - [[Customize Behaviour]]
