@@ -45,7 +45,7 @@ This section lists and describes the functions of the `SceneLayerEditor`.
 |Add Layer|Add `Layer`.<br>See [Layer](#Layer) for details.|
 |Paste Layer|Duplicate and paste the copied `Layer`.<br>See [Right-click menu on the Layer](#Layer) for how to copy.|
 |Focus Running Layer|Play mode only. Focuses on the running `Layer`.|
-|Open Entry Scene|Open the scene to which the SceneLayer currently being edited is associated.<br>To associate, follow the steps in [Runtime setup](#Runtime setup).|
+|Open Entry Scene|Open the scene to which the SceneLayer currently being edited is associated.<br>To associate, follow the steps in [Runtime setup](#Runtime-setup).|
 
 # Layer   
 A `Layer` is a unit of a single screen.  
@@ -66,7 +66,7 @@ This ScriptableObject is the entity of `Layer`.
 ![image](https://user-images.githubusercontent.com/33303650/197506337-b23d150a-9d27-438a-9287-b12ce146c1f9.png)  
 |  Menu  |  Details  |
 |  --  |  --  |
-|Copy Layer|Copy `Layer`.<br>[Right-click menu on the editor]Duplicate it using `Paste Layer` from the (#Right-click menu on the editor)|
+|Copy Layer|Copy `Layer`.<br>[Right-click menu on the editor]Duplicate it using `Paste Layer` from the [Right-click menu on the editor](#Right-click-menu-on-the-editor)|
 |Remove Layer|Remove `Layer`.|
 |Create Transition|Create `Transition`.<br>See [Transition](#Transition) for details.|
 |Set Entry|Set as the first `Layer` to be executed.|
@@ -81,7 +81,7 @@ Clicking `Layer` selects the entity on the Project and brings up the editing win
 |Beheviour Type|Specify the type of `Layer`.<br>Custom scripts can be specified.<br>(See [[Customize Behaviour]] for details.)|
 |Name|Specify the name of the `Layer`.|
 |Preview Layer|Preview `Layer`.<br>Features exclusive to the Pro Version.<br>(See [[Preview scenes in Layer.(Pro Only)]] for details.)|
-|+|Add a `Loader`.<br>Use `Loader` to display objects on the screen.<br>(See [Create Loader](#Create Loader) for details.)|
+|+|Add a `Loader`.<br>Use `Loader` to display objects on the screen.<br>(See [Create Loader](#Create-Loader) for details.)|
 
 ## Create child Layer
 Double-click on `Layer` to create a child layer.  
