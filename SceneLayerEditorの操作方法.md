@@ -64,7 +64,7 @@ SceneLayerのシーン遷移を組むためには`SceneLayerEditor`を使用し�
 ![image](https://user-images.githubusercontent.com/33303650/197506337-b23d150a-9d27-438a-9287-b12ce146c1f9.png)  
 |  機能名  |  説明  |
 |  --  |  --  |
-|Copy Layer|`Layer`をコピーする。<br>[エディタ上の右クリックメニュー](#エディタ上の右クリックメニュー)の`Paste `Layer``を使って複製する。|
+|Copy Layer|`Layer`をコピーする。<br>[エディタ上の右クリックメニュー](#エディタ上の右クリックメニュー)の`Paste Layer`を使って複製する。|
 |Remove Layer|`Layer`を削除する。|
 |Create Transition|`Transition`を作成する。<br>詳しくは[Transition](#Transition)を参照。|
 |Set Entry|最初に実行する`Layer`として設定する。|
