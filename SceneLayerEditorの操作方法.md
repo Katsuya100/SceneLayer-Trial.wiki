@@ -167,9 +167,9 @@ SceneLayerのシーン遷移を組むためには`SceneLayerEditor`を使用し�
 
 |  パラメーター  |  説明  |
 |  --  |  --  |
-|Receive Field|Instantiateしたオブジェクトを渡す変数を指定できる。<br>([[PrefabやScene内のインスタンスをSerialzieFieldで参照する]]を参照。)|
-|On Instantiated|Instantiateしたオブジェクトを渡す関数を指定できる。<br>([[PrefabやScene内のインスタンスをSerialzieFieldで参照する]]を参照。)|
-|On Destroyed|Destroyした通知を渡す変数を指定できる。<br>([[PrefabやScene内のインスタンスをSerialzieFieldで参照する]]を参照。)|
+|Receive Field|Instantiateしたオブジェクトを渡す変数を指定できる。<br>([[LoaderのインスタンスイベントをLayerで受け取る]]を参照。)|
+|On Instantiated|Instantiateしたオブジェクトを渡す関数を指定できる。<br>([[LoaderのインスタンスイベントをLayerで受け取る]]を参照。)|
+|On Destroyed|Destroyした通知を渡す変数を指定できる。<br>([[LoaderのインスタンスイベントをLayerで受け取る]]を参照。)|
 |Load From|どの`Layer`でLoadを実行するかを指定できる。<br>指定されていない`Layer`に遷移した場合、Unloadされる。<br>([[プリロード]]を参照)|
 |Load.Start|Loadを開始するタイミングをシーケンスイベントで指定する。<br>([[Loaderの処理の開始、待機のタイミングを指定する]]を参照。)|
 |Load.Wait For Complete|Loadを待機するタイミングをシーケンスイベントで指定する。<br>([[Loaderの処理の開始、待機のタイミングを指定する]]を参照。)|
