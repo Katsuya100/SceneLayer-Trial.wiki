@@ -24,7 +24,7 @@ There are four different values that can be selected here, as follows
 *Please see [[Sequence Event]] for more information on timing.
 
 ## If Instantiate runs before Load
-A special condition may be set as shown in the image below. 
+A special condition may be set as shown in the image below.   
 ![image](https://user-images.githubusercontent.com/33303650/196207357-f9dac171-ece5-4fc7-a73f-8a73e70ac2e6.png)  
 It is set up so that `Instantiate` is executed before `Load` is run.  
 In this case, FailSafe will automatically call `Load` and Instantiate will be executed immediately afterwards.  
