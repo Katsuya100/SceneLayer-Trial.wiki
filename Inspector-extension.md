@@ -22,6 +22,6 @@ public class TitleEditor : LayerInspector
 ```
 4. Override the `OnPropertyInspectorGUI` function and write the editor extension.
 
-## 注意点
+## Note
 Extending `UnityEditor.Editor` by direct inheritance may lead to problems.  
 Also, be careful not to use `OnInspectorGUI`.
