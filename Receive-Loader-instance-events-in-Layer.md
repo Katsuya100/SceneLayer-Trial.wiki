@@ -9,7 +9,7 @@ The type of this member and the type of `LoaderBehaviour.InstanceType` must be a
 *Not supported for "custom implicit casts". Type.IsAssignableFrom` must be true.  
   
 Open Layer's Inspector and find the target Loader.  
-Specify the previously mentioned member in [Advanced Options > Receive Field]  
+Specify the previously mentioned member in [Advanced Options > Receive Field].  
 *Note that if the recipient's type is incorrect, it cannot be selected.  
 ![image](https://user-images.githubusercontent.com/33303650/196027701-1ba19768-2c3b-45de-a3c0-42dca9f7dd3e.png)  
 You can now receive the result at the time of instance creation.  
