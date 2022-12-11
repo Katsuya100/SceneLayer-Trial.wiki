@@ -73,7 +73,7 @@
 - [[Implement callbacks with async|Implement callbacks with async(Pro Only)]]
 - [[Immediately open Entry Scene|Immediately open Entry Scene(Pro Only)]]
 - [[Preview scenes in Layer.|Preview scenes in Layer.(Pro Only)]]
-- [[Moving from the trial version to the full version and from the full version to the trial version]]
+- [[Moving from the Trial Version to the Pro Version and from the Pro Version to the Trial Version]]
 
 ### Others
 - [[When the asset is corrupted]]
