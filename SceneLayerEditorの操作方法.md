@@ -71,7 +71,7 @@ SceneLayerのシーン遷移を組むためには`SceneLayerEditor`を使用し�
 
 ## Layerの編集
 ![image](https://user-images.githubusercontent.com/33303650/197382898-00f0356a-f579-45f6-a59e-dd29a2b7301b.png)  
-`Layer`をクリックするとProject上の実態が選択され、Inspector上に編集画面が表示されます。
+`Layer`をクリックするとProject上の実体が選択され、Inspector上に編集画面が表示されます。
 
 |  パラメーター  |  説明  |
 |  --  |  --  |
@@ -108,7 +108,7 @@ SceneLayerのシーン遷移を組むためには`SceneLayerEditor`を使用し�
 
 ## Transitionの編集
 ![image](https://user-images.githubusercontent.com/33303650/197383774-74f4ed4d-d931-4965-902b-99267160f0cc.png)  
-`Transition`をクリックするとProject上の実態が選択され、Inspector上に編集画面が表示されます。  
+`Transition`をクリックするとProject上の実体が選択され、Inspector上に編集画面が表示されます。  
 
 |  パラメーター  |  説明  |
 |  --  |  --  |
