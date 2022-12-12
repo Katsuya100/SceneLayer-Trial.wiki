@@ -51,7 +51,7 @@ Here we use `Title.unity` `ScreenSample.unity` as an example.
 6. Add `Title.unity` `ScreenSample.unity` in BuildSettings. 
 ![image](https://user-images.githubusercontent.com/33303650/207044387-448e8e8b-abd0-405d-997b-a0f7cd9aab74.png)
 
-## シーンをロードする
+## Load Scene
 1. Click on `Title` Layer on the `Scene Layer Editor`.
 2. Click [+] on Inspector to create a `SceneLoader`.  
 ![image](https://user-images.githubusercontent.com/33303650/207044675-a0fe5a17-7ed7-426f-b967-86e89c73c780.png)
@@ -71,7 +71,7 @@ Here we use `Root.unity` as an example.
 4. Add `SceneLayerProject/Runtime/Entry` to Entry on Inspector.  
 ![image](https://user-images.githubusercontent.com/33303650/174472485-597666c5-ff7d-4fa6-91d1-0439fe542d33.png)
 
-## 実行確認
+## Playmode Test
 Put `Root.unity` in Play mode and you will see that the `Title.unity` you just created is loaded.  
 Click the `Tap` button to transition from `Title.unity` to `ScreenSample.unity`.  
 ![Animation2](https://user-images.githubusercontent.com/33303650/207046204-173d9a8e-5639-486d-912f-f69a42ea91eb.gif)  
