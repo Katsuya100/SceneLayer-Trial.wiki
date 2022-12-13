@@ -2,7 +2,7 @@
 The SceneLayer system is a This system provides a bird's eye view of scene/transition management for the entire game.  
 The editor manages screen transitions in a node-based manner The system enables game development with high visibility.  
 Editing is also easy.  
-![Animation](https://user-images.githubusercontent.com/33303650/206894918-b5576ba5-cd8a-4ea2-88fd-3a6db3b16b81.gif)
+![Animation](https://user-images.githubusercontent.com/33303650/207226916-3e88f6a8-f0b2-4473-801d-a52a1383bc58.gif)  
 
 On runtime, scene meta information and transition information is always maintained on-memory.  
 This facilitates information transfer between scenes.  
