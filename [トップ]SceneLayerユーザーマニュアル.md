@@ -5,7 +5,7 @@ SceneLayerシステムは、
 可視性が高く見通しの良いゲーム開発が可能になります。  
 また、編集も容易です。  
 
-![Animation](https://user-images.githubusercontent.com/33303650/206894918-b5576ba5-cd8a-4ea2-88fd-3a6db3b16b81.gif)
+![Animation](https://user-images.githubusercontent.com/33303650/207226916-3e88f6a8-f0b2-4473-801d-a52a1383bc58.gif)
 
 ランタイム上ではシーンのメタ情報や遷移情報を常にオンメモリで保持しています。  
 そのため、シーン間の情報伝達が容易になります。  
