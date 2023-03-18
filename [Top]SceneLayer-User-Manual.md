@@ -51,6 +51,7 @@ For the **SceneLayer Pro Version**, this is governed by the license terms on the
 - [[Sequence Event]]
 - [[Order of execution of events in the system]]
 - [API Reference](https://github.com/Katsuya100/SceneLayer-Trial/releases)
+- [[About Samples]]
 
 ### Applied Usage
 - [[Referencing instances in Prefab and Scene with SerialzieField]]
