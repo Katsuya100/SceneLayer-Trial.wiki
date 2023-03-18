@@ -50,8 +50,8 @@ For the **SceneLayer Pro Version**, this is governed by the license terms on the
 - [[Customize Behaviour]]
 - [[Sequence Event]]
 - [[Order of execution of events in the system]]
-- API Reference
-- Sample
+- [API Reference](https://github.com/Katsuya100/SceneLayer-Trial/releases)
+- [Sample](https://github.com/Katsuya100/SceneLayer-Trial/releases)
 
 ### Applied Usage
 - [[Referencing instances in Prefab and Scene with SerialzieField]]
