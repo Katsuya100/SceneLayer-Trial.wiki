@@ -13,6 +13,7 @@
 - [[シーケンスイベント]]
 - [[システム内の処理の実行順序]]
 - [APIリファレンス](https://github.com/Katsuya100/SceneLayer-Trial/releases)
+- [[サンプルの解説]]
 
 ### 応用
 - [[PrefabやScene内のインスタンスをSerialzieFieldで参照する]]
@@ -53,6 +54,7 @@
 - [[Sequence Event]]
 - [[Order of execution of events in the system]]
 - [API Reference](https://github.com/Katsuya100/SceneLayer-Trial/releases)
+- [[About Samples]]
 
 ### Applied Usage
 - [[Referencing instances in Prefab and Scene with SerialzieField]]
