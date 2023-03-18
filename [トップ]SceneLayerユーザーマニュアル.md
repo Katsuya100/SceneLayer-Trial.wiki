@@ -55,6 +55,7 @@ overrideすることで高いカスタム性を発揮します。
 - [[シーケンスイベント]]
 - [[システム内の処理の実行順序]]
 - [APIリファレンス](https://github.com/Katsuya100/SceneLayer-Trial/releases)
+- [[サンプルの解説]]
 
 ### 応用
 - [[PrefabやScene内のインスタンスをSerialzieFieldで参照する]]
