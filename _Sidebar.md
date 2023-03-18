@@ -12,8 +12,8 @@
 - [[Behaviourをカスタムする]]
 - [[シーケンスイベント]]
 - [[システム内の処理の実行順序]]
-- APIリファレンス
-- サンプル
+- [APIリファレンス](https://github.com/Katsuya100/SceneLayer-Trial/releases)
+- [サンプル](https://github.com/Katsuya100/SceneLayer-Trial/releases)
 
 ### 応用
 - [[PrefabやScene内のインスタンスをSerialzieFieldで参照する]]
@@ -53,8 +53,8 @@
 - [[Customize Behaviour]]
 - [[Sequence Event]]
 - [[Order of execution of events in the system]]
-- API Reference
-- Sample
+- [APIリファレンス](https://github.com/Katsuya100/SceneLayer-Trial/releases)
+- [サンプル](https://github.com/Katsuya100/SceneLayer-Trial/releases)
 
 ### Applied Usage
 - [[Referencing instances in Prefab and Scene with SerialzieField]]
