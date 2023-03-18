@@ -6,14 +6,13 @@
 
 ### 基本
 - [[クイックスタート]]
-- [[インストール方法]]
+- [[パッケージやサンプルのインストール方法]]
 - [[SceneLayerEditorの操作方法]]
 - [[プリセットされたBehaviour]]
 - [[Behaviourをカスタムする]]
 - [[シーケンスイベント]]
 - [[システム内の処理の実行順序]]
 - [APIリファレンス](https://github.com/Katsuya100/SceneLayer-Trial/releases)
-- [サンプル](https://github.com/Katsuya100/SceneLayer-Trial/releases)
 
 ### 応用
 - [[PrefabやScene内のインスタンスをSerialzieFieldで参照する]]
