@@ -46,14 +46,13 @@
 
 ### Basic usage
 - [[Quick Start]]
-- [[How to Install]]
+- [[How to Install Package and Sample]]
 - [[How to operate SceneLayerEditor]]
 - [[Preset Behaviour]]
 - [[Customize Behaviour]]
 - [[Sequence Event]]
 - [[Order of execution of events in the system]]
 - [API Reference](https://github.com/Katsuya100/SceneLayer-Trial/releases)
-- [Sample](https://github.com/Katsuya100/SceneLayer-Trial/releases)
 
 ### Applied Usage
 - [[Referencing instances in Prefab and Scene with SerialzieField]]
